@@ -18,7 +18,6 @@ func main() {
 		data := make([]byte, 8)
 		n, err := file.Read(data)
 		if err != nil {
-			fmt.Printf("error: %s\n", err.Error())
 			break
 		}
 
